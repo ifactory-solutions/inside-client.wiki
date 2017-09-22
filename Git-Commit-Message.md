@@ -79,5 +79,3 @@ consistent with the configuration file syntax.
 To migrate your project, change all the commands, where you use `--port-runner`
 to `--runner-port`.
 ```
-
-This document is based on AngularJS Git Commit Msg Convention. See the commit history for examples of properly-formatted commit messages.
